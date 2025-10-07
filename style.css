@@ -1,0 +1,544 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    direction: rtl;
+    overflow-x: hidden;
+    background: #eee;
+    font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    color: #000;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    height: 100%;
+}
+#banner {
+    background: linear-gradient(rgba(148, 147, 147, 0.089), #cfb9a200),
+        url(image/cover.jpeg);
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+    background-position: 50% center; /* התאימי את האחוז לפי הצורך */
+}
+.logo {
+    width: 180px;
+    position: absolute;
+    top: 0.5%;
+    left: 5%;
+    mix-blend-mode: multiply;
+}
+
+.banner-text {
+    text-align: center;
+    color: #000000;
+    padding-top: 10%;
+    padding-left: 30%;
+}
+.banner-text h1 {
+    font-size: 50px;
+    font-family: "Kaushan Script", cursive;
+}
+
+.banner-btn {
+    margin: 80px auto 0;
+    padding-left: 25%;
+    text-align: center;
+}
+.banner-btn a {
+    width: 150px;
+    text-decoration: none;
+    font-size: 22px;
+    display: inline-block;
+    margin: 0 10px;
+    padding: 12px 0;
+    color: #141414;
+    border: 2px solid #141414;
+    position: relative;
+    z-index: 1;
+    transition: color 0.5s;
+}
+
+.banner-btn a span {
+    width: 0;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: #cfb9a2a8;
+    z-index: -1;
+    transition: 0.5s;
+}
+.banner-btn a:hover span {
+    width: 100%;
+}
+
+.banner-btn a:hover {
+    color: #fffdfd;
+}
+
+#sideNav {
+    width: 200px;
+    height: 100vh;
+    position: fixed;
+    right: -200px;
+    top: 0;
+    background: #cfb9a2ef;
+    z-index: 2;
+    transition: 0.5s;
+}
+nav ul li {
+    list-style: none;
+    margin: 50px 20px;
+}
+nav ul li a {
+    text-decoration: none;
+    font-size: 22px;
+    color: #000000;
+}
+#menuBtn {
+    width: 50px;
+    height: 50px;
+    background: #cfb9a2a4;
+    text-align: center;
+    position: fixed;
+    right: 30px;
+    top: 20px;
+    border-radius: 3px;
+    z-index: 3;
+    cursor: pointer;
+}
+#menuBtn img {
+    width: 30px;
+    margin-top: 10px;
+}
+@media screen and (max-width: 770px) {
+    #banner {
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        width: 100%;
+        background-position: 40% center; /* התאימי את האחוז לפי הצורך */
+    }
+
+    .logo {
+        width: 130px;
+        position: absolute;
+        top: 3%;
+        left: -75%;
+        position: relative;
+    }
+    .banner-btn {
+        margin: 5px auto 0;
+        transform: translateY(250%);
+    }
+
+    .banner-text h1 {
+        font-size: 22px;
+        padding-bottom: 12px;
+    }
+    .banner-btn a {
+        display: block;
+        margin: 11px auto;
+    }
+}
+
+/* Features */
+#Features {
+    width: 100%;
+    max-height: 100vh; /* מגביל את הגובה המקסימלי של הסקציה */
+    background: #fff;
+}
+
+.feature-container {
+    display: flex;
+    flex-direction: row-reverse; /* This will put the content on the right */
+    align-items: center;
+    height: 100%;
+    max-height: 90vh; /* מגביל את הגובה המקסימלי של המיכל */
+}
+
+.image-half,
+.content-half {
+    width: 50%;
+    height: 90vh;
+}
+
+.image-half img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.content-half {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content {
+    padding: 20px;
+    text-align: right; /* Aligns text to the right for RTL languages */
+    font-size: 24px;
+}
+
+.title-text {
+    font-size: 54px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+#Features h1 {
+    font-size: 54px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.Classes ul {
+    /* list-style-type: none; */
+    padding: 0;
+}
+
+.Classes li {
+    margin-bottom: 10px;
+}
+
+@media screen and (max-width: 550px) {
+    .logo {
+        transform: translateX(50px);
+    }
+}
+
+@media screen and (max-width: 770px) {
+    #Features {
+        width: 100%;
+        padding: 4px 0;
+        background: #fff;
+        max-height: none; /* מבטל את הגבלת הגובה במובייל */
+    }
+
+    .content {
+        margin: 0 auto;
+        text-align: right;
+        width: 100%;
+        max-width: 100%;
+        padding: 0 10px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .title-text h1 {
+        font-size: 22px;
+    }
+    .Features {
+        flex-basis: 100%;
+        transform: none;
+        margin: 0 auto;
+    }
+
+    .content-half {
+        padding: 8px;
+        padding-right: 5%;
+    }
+    .Classes {
+        align-items: center;
+        font-size: 14px;
+        transform: translateY(-12%);
+    }
+
+    .Classes ui {
+        font-size: 18px;
+    }
+    .Classes li {
+        margin-bottom: 9px;
+    }
+
+    .Features-img {
+        flex-basis: 100%;
+        margin: 0px auto 0;
+        transform: none;
+    }
+    .Features-img {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+        flex-basis: 100%;
+        background: linear-gradient(rgba(0, 0, 0, 0.5), #cfb9a27a),
+            url(image/IMG_7.JPG);
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+    }
+    .image-half,
+    .content-half {
+        width: 100%;
+        height: auto; /* מאפשר לתוכן לקבוע את הגובה */
+    }
+
+    .image-half img {
+        max-height: 100vh; /* מגביל את גובה התמונה במובייל */
+        width: 100%;
+        object-fit: cover;
+        height: 60vh;
+    }
+}
+
+/* Schedule */
+#Schedule {
+    width: 100%;
+    padding: 40px;
+    background: #29272615;
+}
+
+#Schedule h1 {
+    font-size: 54px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+@media screen and (max-width: 770px) {
+    #Schedule {
+        width: 100%;
+        padding: 20px;
+        background: #efefef;
+    }
+    .title-text {
+        text-align: center;
+    }
+}
+
+/* instagram */
+#instagram {
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    background: #beb9acd5;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+    text-align: right;
+}
+#instagram .title-text {
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    text-align: right;
+}
+#instagram h1 {
+    text-align: center;
+    font-family: "Varela Round", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 60px;
+    color: #141414;
+    padding: 20px;
+}
+
+.instagram-media {
+    width: 100%; /* או כל רוחב רצוי */
+    max-width: 1200px; /* מגביל את הרוחב המקסימלי */
+    margin: 0 auto;
+    top: -10px;
+    /* transform: translate(10%, -0%); */
+}
+
+@media screen and (max-width: 770px) {
+    #instagram {
+        width: 100%;
+        padding: 10px; /* הוסף padding בצדדים */
+        background: #beb9acd5;
+        display: flex;
+        flex-direction: column; /* שינוי לסידור אנכי */
+        align-items: center; /* מרכוז אופקי */
+        text-align: center;
+    }
+    #instagram h1 {
+        text-align: center; /* מרכוז הטקסט */
+        width: 100%; /* רוחב מלא */
+        font-size: 44px;
+    }
+
+    .title-text {
+        width: 100%; /* רוחב מלא */
+        padding-bottom: 35px;
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* מרכוז אופקי של התוכן */
+    }
+
+    .instagram-media {
+        margin: 0 auto; /* מרכוז אופקי */
+    }
+}
+
+/* Shop */
+#Shop {
+    width: 100%;
+    padding: 40px;
+    background: #fff;
+}
+
+.title-text h1 {
+    font-size: 30px;
+}
+
+#Shop h1 {
+    font-size: 54px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+@media screen and (max-width: 770px) {
+    #Shop {
+        width: 100%;
+        padding: 20px;
+        background: #fff;
+    }
+    .title-text {
+        text-align: center;
+        padding-bottom: 35px;
+        font-size: 34;
+    }
+}
+
+/* footer */
+#footer {
+    padding: 90px 120px 20px;
+    background: #cfb9a22f;
+    /*האלמנט ממוקם ביחס למיקום הרגיל שלו, כך ט*/
+    position: relative;
+    width: 100%;
+    margin: 0;
+    /* margin-bottom: -170px; */
+}
+#footer h1 {
+    font-size: 54px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: right;
+}
+#footer .title-text p {
+    font-size: 26px;
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+.footer-row {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.footer-left,
+.footer-right {
+    flex-basis: 45%;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.footer-left i {
+    font-size: 40px;
+    /* הגדר את סגנון הגבולות עבור אלמנטים שונים:*/
+    border: 2px solid #927d66;
+    border-radius: 50px;
+    /* סמן מצביע */
+    cursor: pointer;
+    color: #927d66;
+    transition: 0.5s;
+    margin: 15px;
+    margin: center;
+}
+.footer-left .bxl-instagram {
+    border-radius: 10px;
+}
+
+.footer-left i.hovered:hover {
+    background: #927d66;
+    color: #fff;
+    transform: translateY(-7px);
+}
+
+.footer-right {
+    text-align: right;
+    font-size: 20px;
+}
+.footer-left {
+    text-align: left;
+    font-size: 30px;
+}
+
+.footer-right i {
+    font-size: 30px;
+    color: #927d66;
+    margin: 10px;
+}
+
+.footer-row h1 {
+    /* margin: 0 auto;  */
+    margin: 10px 35px;
+}
+.footer-row p {
+    /* line-height: 20px; */
+    line-height: 35px;
+}
+.footer-img {
+    width: 23%; /* שינוי מ-max-width ל-width כדי לכסות בדיוק חצי מהרוחב */
+    height: 100%; /* כיסוי מלוא גובה האלמנט המכיל */
+    opacity: 0.3;
+    position: absolute;
+    left: 0; /* מיקום בצד שמאל של האלמנט המכיל */
+    top: 0; /* מיקום בחלק העליון של האלמנט המכיל */
+    object-fit: cover; /* לוודא שהתמונה מכסה את כל השטח שהוקצה לה */
+    transform: none; /* ביטול ה-transform הקודם */
+    transform: translateX(165%);
+}
+#footer .Copyright {
+    text-align: center;
+    font-size: 12px;
+    margin-top: -9px;
+    padding: 5px;
+}
+@media screen and (max-width: 770px) {
+    .footer-left,
+    .footer-right {
+        flex-basis: 100%;
+        font-size: 16px;
+        text-align: right;
+    }
+    .footer-right {
+        transform: translateX(35%);
+    }
+
+    .footer-right i {
+        font-size: 30px;
+        color: #927d66;
+        margin-right: 5px;
+
+        white-space: nowrap;
+    }
+    .footer-img {
+        top: 45%;
+    }
+    .footer-right p {
+        display: flex;
+        align-items: center;
+        margin-right: 5px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    #footer {
+        padding-left: 60px;
+        padding-right: 60px;
+    }
+}
